@@ -161,10 +161,5 @@ Result: `−7 + j22`
 ## 👩‍💻 Author
 
 **Tejasvini**  
-VLSI Design Student
 
 ---
-
-## 📜 License
-
-This project is open-source and available under the [MIT License](LICENSE).
